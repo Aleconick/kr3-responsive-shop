@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакты — Задушевный книжный</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">Задушевный книжный</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        ☰ Меню
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Книга</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contacts-info">
+            <h1 class="section__title">Свяжитесь с нами</h1>
+            <p style="color: var(--color-muted); margin-bottom: 24px;">
+              Мы всегда рады помочь с выбором книги или ответить на любые вопросы.
+            </p>
+
+            <div class="contact-block">
+              <h2 class="contact-block__title">Телефон</h2>
+              <p class="contact-block__text"><a href="tel:+78001234567">8 800 123-45-67</a></p>
+            </div>
+
+            <div class="contact-block">
+              <h2 class="contact-block__title">Электронная почта</h2>
+              <p class="contact-block__text"><a href="mailto:hello@zadushevny.ru">hello@zadushevny.ru</a></p>
+            </div>
+
+            <div class="contact-block">
+              <h2 class="contact-block__title">Режим работы</h2>
+              <p class="contact-block__text">Ежедневно с 10:00 до 20:00</p>
+            </div>
+
+            <div class="contact-block">
+              <h2 class="contact-block__title">Мы в соцсетях</h2>
+              <p class="contact-block__text">
+                <a href="#">Telegram</a> &nbsp;•&nbsp; <a href="#">ВКонтакте</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="form-wrapper">
+            <h2 class="section__title" style="font-size: 1.45rem; margin-bottom: 16px;">Напишите нам</h2>
+            <form class="order-form" action="#" method="post">
+              <div class="order-form__field">
+                <label class="order-form__label" for="contact-name">Ваше имя *</label>
+                <input class="order-form__input" id="contact-name" name="name" type="text" required autocomplete="name" placeholder="Иван">
+              </div>
+
+              <div class="order-form__field">
+                <label class="order-form__label" for="contact-email">E-mail *</label>
+                <input class="order-form__input" id="contact-email" name="email" type="email" required autocomplete="email" placeholder="ivan@example.com">
+              </div>
+
+              <div class="order-form__field order-form__field--full">
+                <label class="order-form__label" for="contact-message">Сообщение *</label>
+                <textarea class="order-form__input" id="contact-message" name="message" rows="4" required placeholder="Чем мы можем вам помочь?"></textarea>
+              </div>
+
+              <div class="order-form__check order-form__field--full">
+                <input id="contact-consent" name="consent" type="checkbox" required>
+                <label for="contact-consent">Я согласен на обработку персональных данных *</label>
+              </div>
+
+              <button class="button order-form__submit order-form__field--full" type="submit">Отправить сообщение</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Ваш «Задушевный книжный». К читателю — с душой.</p>
+      <a class="site-footer__link" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

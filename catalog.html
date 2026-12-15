@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог — Задушевный книжный</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">Задушевный книжный</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        ☰ Меню
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Книга</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <h1 class="section__title">Каталог книг</h1>
+
+        <button class="button button--secondary filters-toggle" type="button" aria-expanded="false" aria-controls="catalog-filters">
+          Показать фильтры
+        </button>
+
+        <div class="catalog-layout">
+          <aside class="filters" id="catalog-filters" aria-labelledby="filters-title">
+            <h2 class="filters__title" id="filters-title">Жанры</h2>
+            <label class="filters__label"><input type="checkbox" name="genre-fantasy" checked> Фантастика</label>
+            <label class="filters__label"><input type="checkbox" name="genre-mystic"> Мистика</label>
+            <label class="filters__label"><input type="checkbox" name="genre-classic"> Классика</label>
+            <label class="filters__label"><input type="checkbox" name="genre-novel"> Роман</label>
+            <label class="filters__label"><input type="checkbox" name="genre-tale"> Сказка</label>
+
+            <h2 class="filters__title" style="margin-top: 20px;">Цена</h2>
+            <label class="filters__label"><input type="radio" name="price" checked> Любая</label>
+            <label class="filters__label"><input type="radio" name="price"> До 500 ₽</label>
+            <label class="filters__label"><input type="radio" name="price"> От 500 ₽</label>
+
+            <button class="button" type="button" style="width: 100%; margin-top: 16px;">Применить</button>
+          </aside>
+
+          <div class="product-grid product-grid--catalog">
+            <article class="product-card">
+              <span class="product-card__badge">Хит</span>
+              <img
+                src="images/ponedel.jpg"
+                srcset="images/ponedel-480.jpg 480w, images/ponedel-960.jpg 960w"
+                sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 380px"
+                alt="Обложка книги «Понедельник начинается в субботу»"
+                class="product-card__cover"
+                width="400" height="600" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <p class="product-card__category">Фантастика</p>
+                <h2 class="product-card__title">Понедельник начинается в субботу</h2>
+                <p class="product-card__description">Стругацкие. Институт чародейства и волшебства.</p>
+                <p class="product-card__price">790 ₽</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <span class="product-card__badge">Новинка</span>
+              <img
+                src="images/sianie.jpg"
+                srcset="images/sianie-480.jpg 480w, images/sianie-960.jpg 960w"
+                sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 380px"
+                alt="Обложка книги «Сияние»"
+                class="product-card__cover"
+                width="400" height="600" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <p class="product-card__category">Мистика</p>
+                <h2 class="product-card__title">Сияние</h2>
+                <p class="product-card__description">Стивен Кинг. Отель «Оверлук» и безумие.</p>
+                <p class="product-card__price">640 ₽</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="images/ledy.jpg"
+                srcset="images/ledy-480.jpg 480w, images/ledy-960.jpg 960w"
+                sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 380px"
+                alt="Обложка книги «Любовник леди Чаттерлей»"
+                class="product-card__cover"
+                width="400" height="600" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <p class="product-card__category">Роман</p>
+                <h2 class="product-card__title">Любовник леди Чаттерлей</h2>
+                <p class="product-card__description">Д. Г. Лоуренс. История запретной любви.</p>
+                <p class="product-card__price">520 ₽</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="images/palata.jpg"
+                srcset="images/palata-480.jpg 480w, images/palata-960.jpg 960w"
+                sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 380px"
+                alt="Обложка книги «Палата номер 6»"
+                class="product-card__cover"
+                width="400" height="600" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <p class="product-card__category">Классика</p>
+                <h2 class="product-card__title">Палата номер 6</h2>
+                <p class="product-card__description">А. П. Чехов. Размышления о жизни и безумии.</p>
+                <p class="product-card__price">450 ₽</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img
+                src="images/alica.jpg"
+                srcset="images/alica-480.jpg 480w, images/alica-960.jpg 960w"
+                sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 380px"
+                alt="Обложка книги «Алиса в Стране Чудес»"
+                class="product-card__cover"
+                width="400" height="600" loading="lazy" decoding="async">
+              <div class="product-card__body">
+                <p class="product-card__category">Сказка</p>
+                <h2 class="product-card__title">Алиса в Стране Чудес</h2>
+                <p class="product-card__description">Льюис Кэрролл. Абсурд и приключения.</p>
+                <p class="product-card__price">590 ₽</p>
+                <a class="button product-card__button" href="product.html">Подробнее</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Ваш «Задушевный книжный». Всегда с душой к читателю.</p>
+      <a class="site-footer__link" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

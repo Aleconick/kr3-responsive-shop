@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Задушевный книжный — книжная лавка</title>
+  <meta name="description" content="Книжная лавка «Задушевный книжный»: художественная литература, фантастика и детские книги.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">Задушевный книжный</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        ☰ Меню
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link" href="product.html">Книга</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="container">
+        <p class="hero__label">Книжная лавка</p>
+        <h1 class="hero__title">Книги, которые остаются с вами</h1>
+        <p class="hero__text">
+          Подбираем художественную литературу и детские книги.
+          Поможем найти издание, которое захочется перечитывать.
+        </p>
+        <div class="hero__actions">
+          <a class="button" href="catalog.html">Перейти в каталог</a>
+          <a class="button button--secondary" href="order.html">Оставить заявку</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="advantages">
+      <div class="container">
+        <h2 class="section__title">Почему «Задушевный книжный»</h2>
+        <div class="advantages">
+          <article class="advantage">
+            <h3 class="advantage__title">Живая подборка</h3>
+            <p>Не просто полки с книгами, а рекомендации под настроение и запрос.</p>
+          </article>
+          <article class="advantage">
+            <h3 class="advantage__title">Проверенные издания</h3>
+            <p>Следим за качеством перевода и печати.</p>
+          </article>
+          <article class="advantage">
+            <h3 class="advantage__title">Помощь с выбором</h3>
+            <p>Можно оставить заявку, и мы предложим 2–3 варианта.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--muted" id="popular">
+      <div class="container">
+        <div class="section__head">
+          <h2 class="section__title">Популярные книги</h2>
+          <a class="section__link" href="catalog.html">Весь каталог</a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <span class="product-card__badge">Хит</span>
+            <img
+              src="images/ponedel.jpg"
+              srcset="images/ponedel-480.jpg 480w, images/ponedel-960.jpg 960w, images/ponedel.jpg 1200w"
+              sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 33vw"
+              alt="Обложка книги «Понедельник начинается в субботу»"
+              class="product-card__cover"
+              width="400"
+              height="600"
+              loading="lazy"
+              decoding="async">
+            <div class="product-card__body">
+              <p class="product-card__category">Фантастика</p>
+              <h3 class="product-card__title">Понедельник начинается в субботу</h3>
+              <p class="product-card__description">Аркадий и Борис Стругацкие. Институт чародейства и волшебства.</p>
+              <p class="product-card__price">790 ₽</p>
+              <a class="button product-card__button" href="product.html">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <span class="product-card__badge">Новинка</span>
+            <img
+              src="images/sianie.jpg"
+              srcset="images/sianie-480.jpg 480w, images/sianie-960.jpg 960w, images/sianie.jpg 1200w"
+              sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 33vw"
+              alt="Обложка книги «Сияние»"
+              class="product-card__cover"
+              width="400"
+              height="600"
+              loading="lazy"
+              decoding="async">
+            <div class="product-card__body">
+              <p class="product-card__category">Мистика</p>
+              <h3 class="product-card__title">Сияние</h3>
+              <p class="product-card__description">Стивен Кинг. Семья Торрансов в отеле «Оверлук».</p>
+              <p class="product-card__price">640 ₽</p>
+              <a class="button product-card__button" href="product.html">Подробнее</a>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <img
+              src="images/ledy.jpg"
+              srcset="images/ledy-480.jpg 480w, images/ledy-960.jpg 960w, images/ledy.jpg 1200w"
+              sizes="(max-width: 639px) 100vw, (max-width: 991px) 50vw, 33vw"
+              alt="Обложка книги «Любовник леди Чаттерлей»"
+              class="product-card__cover"
+              width="400"
+              height="600"
+              loading="lazy"
+              decoding="async">
+            <div class="product-card__body">
+              <p class="product-card__category">Роман</p>
+              <h3 class="product-card__title">Любовник леди Чаттерлей</h3>
+              <p class="product-card__description">Д. Г. Лоуренс. История запретной любви.</p>
+              <p class="product-card__price">520 ₽</p>
+              <a class="button product-card__button" href="product.html">Подробнее</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container">
+        <h2 class="section__title">Контакты</h2>
+        <p>Телефон: <a href="tel:+78001234567">8 800 123-45-67</a></p>
+        <p>Мы на связи ежедневно с 10:00 до 20:00.</p>
+        <a class="button" href="contacts.html">Связаться с нами</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Ваш «Задушевный книжный». К читателю — с душой.</p>
+      <a class="site-footer__link" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Наверх" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Понедельник начинается в субботу — Задушевный книжный</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body id="top">
+
+  <a class="skip-link" href="#main-content">Перейти к основному содержимому</a>
+
+  <header class="site-header">
+    <div class="site-header__inner container">
+      <a class="site-header__logo" href="index.html">Задушевный книжный</a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Открыть меню">
+        ☰ Меню
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Основная навигация">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" href="index.html">Главная</a></li>
+          <li><a class="site-nav__link" href="catalog.html">Каталог</a></li>
+          <li><a class="site-nav__link site-nav__link--active" aria-current="page" href="product.html">Книга</a></li>
+          <li><a class="site-nav__link" href="order.html">Заявка</a></li>
+          <li><a class="site-nav__link" href="contacts.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="section">
+      <div class="container">
+        <div class="book-detail">
+          <picture>
+            <source media="(min-width: 768px)" srcset="images/ponedel-960.jpg 960w, images/ponedel.jpg 1200w" sizes="400px">
+            <img
+              src="images/ponedel-480.jpg"
+              srcset="images/ponedel-480.jpg 480w, images/ponedel-960.jpg 960w"
+              sizes="(max-width: 767px) 90vw, 400px"
+              alt="Обложка книги «Понедельник начинается в субботу»"
+              class="book-detail__cover"
+              width="400" height="600" decoding="async">
+          </picture>
+
+          <div class="book-detail__info">
+            <p class="product-card__category">Фантастика</p>
+            <h1 class="book-detail__title">Понедельник начинается в субботу</h1>
+            <p class="book-detail__author">Автор: Аркадий и Борис Стругацкие</p>
+
+            <p class="book-detail__desc">
+              Молодой программист Александр Привалов случайно попадает в Научно-исследовательский институт
+              Чародейства и Волшебства (НИИЧАВО), где магия изучается с научным подходом,
+              а будни сотрудников полны абсурдных и весёлых приключений.
+            </p>
+
+            <p class="book-detail__price">790 ₽</p>
+            <button class="button" type="button" data-modal-open>Заказать книгу</button>
+          </div>
+        </div>
+
+        <div class="specs">
+          <h2 class="specs__title">Характеристики издания</h2>
+          <div class="table-wrapper">
+            <table class="spec-table">
+              <caption>Подробные данные о книге</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Параметр</th>
+                  <th scope="col">Значение</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Автор</th><td>Аркадий и Борис Стругацкие</td></tr>
+                <tr><th scope="row">Издательство</th><td>АСТ</td></tr>
+                <tr><th scope="row">Год выпуска</th><td>1965</td></tr>
+                <tr><th scope="row">Количество страниц</th><td>320</td></tr>
+                <tr><th scope="row">Переплёт</th><td>Твёрдый</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Ваш «Задушевный книжный». Всегда с душой к читателю.</p>
+      <a class="site-footer__link" href="#top">Наверх</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="orderModal" aria-labelledby="modal-title">
+    <div class="modal__content">
+      <button class="modal__close" type="button" data-modal-close aria-label="Закрыть окно">×</button>
+      <h2 class="modal__title" id="modal-title">Заказать книгу</h2>
+      <p class="modal__text">Оставьте контакты, и мы свяжемся с вами для подтверждения заказа.</p>
+
+      <form class="order-form" action="#" method="post">
+        <div class="order-form__field order-form__field--full">
+          <label class="order-form__label" for="modal-name">Ваше имя *</label>
+          <input class="order-form__input" id="modal-name" name="name" type="text" required autocomplete="name" placeholder="Иван">
+        </div>
+
+        <div class="order-form__field order-form__field--full">
+          <label class="order-form__label" for="modal-phone">Телефон *</label>
+          <input class="order-form__input" id="modal-phone" name="phone" type="tel" required autocomplete="tel" placeholder="+7 900 000-00-00">
+        </div>
+
+        <div class="order-form__field order-form__field--full">
+          <label class="order-form__label" for="modal-comment">Комментарий</label>
+          <textarea class="order-form__input" id="modal-comment" name="comment" rows="2" placeholder="Пожелания по заказу..."></textarea>
+        </div>
+
+        <div class="order-form__check order-form__field--full">
+          <input id="modal-consent" name="consent" type="checkbox" required>
+          <label for="modal-consent">Я согласен на обработку персональных данных *</label>
+        </div>
+
+        <button class="button order-form__submit order-form__field--full" type="submit">Отправить заявку</button>
+      </form>
+    </div>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
